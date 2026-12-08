@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-08T05:09:23.456Z",
+  "items": {
+    "math:49": {
+      "kind": "math",
+      "id": "49",
+      "title": "PCA via Covariance Eigendecomposition",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/49",
+      "path": "math/0049-pca-via-covariance-eigendecomposition",
+      "first_solved_at": "2026-12-08T05:09:19.195Z",
+      "last_pushed_at": "2026-12-08T05:09:19.195Z"
+    }
+  }
+}
